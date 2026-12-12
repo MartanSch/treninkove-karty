@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Tréninkové karty</title>
+<meta name="claude:search" content="Mobilní aplikace Tréninkové karty pro losování náhodné karty ze 101 cvičení a her na zpestření volejbalového tréninku. Klepnutím na balíček se karta vysune, otočí a ukáže název a popis úkolu, křížkem se vrací do balíčku. Tmavé pozadí, tmavě modrý rub karet s monogramem TK a drobnými oranžovými detaily. Připomíná losování z balíčku hracích karet.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tréninkové karty">
+<meta name="application-name" content="Tréninkové karty">
+<meta name="theme-color" content="#101820">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" sizes="180x180" href="data:image/png;base64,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">
+<style>
+:root{color-scheme:dark;--blue:#004C97;--black:#101820;--white:#FFFFFF;--orange:#FF6900;--sky:#B8C9E1;--mist:#DDE5ED;--cw:340px;--ch:515px;--dw:245px;--dh:371px;--gap:clamp(24px,4.5vh,44px)}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;background:var(--black)}
+body{position:fixed;inset:0;color:var(--white);font:17px/1.4 -apple-system,"SF Pro Text","SF Pro Display",BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation;overscroll-behavior:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus{outline:none}
+button:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+#app{position:absolute;inset:0;display:grid;padding:calc(env(safe-area-inset-top,0px) + 16px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 16px) max(16px,env(safe-area-inset-left,0px))}
+.view{grid-area:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0}
+#app[data-view=home] #detail,#app[data-view=card] #home{visibility:hidden}
+#app[data-view=moving]{pointer-events:none}
+/* card back: sized in em relative to the card width, so a scaled big card matches a small one exactly */
+.back{position:relative;display:grid;place-items:center;background:var(--blue);border:2px solid var(--black);border-radius:calc(var(--w) * .057);font-size:calc(var(--w) / 20)}
+.back::before{content:"";position:absolute;inset:.75em;border:1px solid var(--sky);border-radius:.6em}
+.logo{display:block;width:41%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="tk" viewBox="0 0 154.03 131"><path fill="#FFFFFF" d="M0 0L70 0L70 20L0 20ZM25 0L45 0L45 100L25 100ZM80 0L100 0L100 100L80 100ZM82.9 47.69L125.29 0L150.71 0L97.1 60.31ZM96.43 47.01L154.03 100L125.97 100L83.57 60.99Z"/><rect x="54.015" y="124" width="46" height="7" rx="3.5" fill="#FF6900"/></symbol></svg>
+<main id="app" data-view="home">
+
+<style>
+#home{text-align:center}
+#head{margin:0;font-size:clamp(30px,8.6vw,40px);line-height:1.05;font-weight:800;letter-spacing:-.025em}
+#deck{position:relative;flex:none;width:var(--dw);height:calc(var(--dh) * 1.105);margin:var(--gap) 0}
+#deck .back{--w:var(--dw);position:absolute;left:0;top:0;width:var(--dw);height:var(--dh);transform-origin:50% 100%}
+#deck .back:nth-child(1){transform:translateY(calc(var(--dh) * .105)) scale(.865)}
+#deck .back:nth-child(2){transform:translateY(calc(var(--dh) * .07)) scale(.91)}
+#deck .back:nth-child(3){transform:translateY(calc(var(--dh) * .035)) scale(.955)}
+#deck:active #deck-top::before{border-color:var(--orange)}
+#hint{margin:0;color:var(--sky);font-size:17px;font-weight:500}
+</style>
+<section id="home" class="view">
+  <h1 id="head">Tréninkové karty</h1>
+  <button id="deck" type="button" aria-label="Vylosovat kartu">
+    <span class="back" aria-hidden="true"><svg class="logo" viewBox="0 0 154.03 131"><use href="#tk" xlink:href="#tk"/></svg></span>
+    <span class="back" aria-hidden="true"><svg class="logo" viewBox="0 0 154.03 131"><use href="#tk" xlink:href="#tk"/></svg></span>
+    <span class="back" aria-hidden="true"><svg class="logo" viewBox="0 0 154.03 131"><use href="#tk" xlink:href="#tk"/></svg></span>
+    <span class="back" id="deck-top" aria-hidden="true"><svg class="logo" viewBox="0 0 154.03 131"><use href="#tk" xlink:href="#tk"/></svg></span>
+  </button>
+  <p id="hint">Klepni a vylosuj kartu</p>
+</section>
+
+<style>
+#drawn{position:relative;flex:none;width:var(--cw);height:var(--ch)}
+.face{position:absolute;inset:0}
+#drawn-back{--w:var(--cw);opacity:0}
+#drawn-front{display:flex;flex-direction:column;background:var(--white);color:var(--black);border-radius:calc(var(--cw) * .057);padding:calc(var(--cw) * .05) calc(var(--cw) * .075) calc(var(--cw) * .08)}
+.row{flex:none;display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-right:calc(var(--cw) * -.035)}
+#num{color:var(--orange);font-size:16px;font-weight:700;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+#close{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--mist);color:var(--blue)}
+#close svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+#close:active{background:var(--orange);color:var(--white)}
+#title{flex:none;margin:calc(var(--cw) * .045) 0 0;color:var(--blue);font-size:clamp(28px,calc(var(--cw) * .1),42px);line-height:1.08;font-weight:800;letter-spacing:-.022em;overflow-wrap:break-word}
+.rule{flex:none;width:40px;height:3px;border-radius:2px;background:var(--orange);margin:calc(var(--cw) * .05) 0}
+#body{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+#desc{margin:0;font-size:clamp(18px,calc(var(--cw) * .062),24px);line-height:1.45}
+</style>
+<section id="detail" class="view">
+  <article id="drawn" role="dialog" aria-modal="true" aria-labelledby="title" aria-describedby="desc">
+    <div id="drawn-back" class="face back" aria-hidden="true"><svg class="logo" viewBox="0 0 154.03 131"><use href="#tk" xlink:href="#tk"/></svg></div>
+    <div id="drawn-front" class="face">
+      <div class="row">
+        <span id="num">Karta 1/101</span>
+        <button id="close" type="button" aria-label="Zavřít kartu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+      </div>
+      <h2 id="title"></h2>
+      <span class="rule" aria-hidden="true"></span>
+      <div id="body"><p id="desc"></p></div>
+    </div>
+  </article>
+</section>
+</main>
+
+<script>
+{
+  // Cards: id 1–101 in the order of the source list, text unchanged.
+  const CARDS = [
+{"id":1,"title":"Trenér: 30 sekund","description":"Trenér vysvětlí každé cvičení nejdéle za 30 sekund."},
+{"id":2,"title":"Trenér: Cíl na začátku","description":"Trenér začne každé vysvětlení cvičení jednou větou o jeho cíli."},
+{"id":3,"title":"Trenér: Tichý trenér","description":"Trenér jedno cvičení neopravuje, jen pozoruje a pak řekne jednu věc."},
+{"id":4,"title":"Trenér: Poslední slovo každého","description":"Trenér se na konci zeptá každého hráče, co mu dnes nejvíc pomohlo."},
+{"id":5,"title":"Rozcvička k tématu","description":"Trenér řekne téma tréninku a rozcvičovací cvičení podle něj vymyslí hráči."},
+{"id":6,"title":"Trenér: Trénink v otázkách","description":"Trenér celý trénink dává zpětnou vazbu jen otázkami."},
+{"id":7,"title":"Trenér: Příště líp","description":"Trenér po každé chybě řekne, co příště udělat, ne co bylo špatně."},
+{"id":8,"title":"Trenér: Vlastní cíl","description":"Trenér řekne svůj cíl na trénink a na konci se hráčů zeptá, jestli ho splnil."},
+{"id":9,"title":"Trenér: Mluvím, když se ptáš","description":"V jednom cvičení mluví trenér jen tehdy, když se hráč zeptá. Každý hráč se během cvičení aspoň jednou zeptá."},
+{"id":10,"title":"Trenér: Pochvala za přístup","description":"Trenér chválí za snahu nebo přístup, ne za výsledek."},
+{"id":11,"title":"Trenér: Pozorovatel","description":"Trenér v každém cvičení sleduje jednoho hráče a pak mu dá jednu konkrétní radu. Hráče střídá, aby se vystřídali všichni."},
+{"id":12,"title":"Hráč vysvětlí cvičení","description":"Každé cvičení vysvětlí hráč, ne trenér. Trenér mu ho předem řekne."},
+{"id":13,"title":"Trenér: Rada a pochvala","description":"Ke každé radě dá trenér stejnému hráči i jednu pochvalu, jedna ku jedné."},
+{"id":14,"title":"Tajný parťák","description":"Na začátku si každý hrou určí tajného parťáka a na konci ho pochválí za konkrétní věc."},
+{"id":15,"title":"Po chybě","description":"Po chybě parťáka mu každý řekne něco povzbudivého."},
+{"id":16,"title":"Otázka na trenéra","description":"Každý se zeptá trenéra na věc, které nerozumí."},
+{"id":17,"title":"Cíl tréninku","description":"Na začátku si každý řekne jeden cíl a na konci trenérovi řekne, jak to šlo."},
+{"id":18,"title":"Jeden detail","description":"Každý se celý trénink soustředí na jeden technický detail k tématu tréninku."},
+{"id":19,"title":"Pojmenovávej to nahlas","description":"V každé hře každý řekne parťákovi, kam soupeř nejčastěji útočí, nebo jiný taktický postřeh."},
+{"id":20,"title":"Druhá strana","description":"Jednu hru hraje každý na straně kurtu, kde normálně nehraje."},
+{"id":21,"title":"Nahrávač v pauze","description":"Kdo čeká na řadu, podává míč tomu, kdo je právě na řadě."},
+{"id":22,"title":"Zhodnocení s parťákem","description":"V každé pauze mezi cvičeními si dvojice nahlas zhodnotí, co jí šlo a co ne."},
+{"id":23,"title":"Dík parťákovi","description":"Na konci každý poděkuje parťákovi za konkrétní věc."},
+{"id":24,"title":"Plácnutí po bodě","description":"Po každé vyhrané výměně si dvojice plácne."},
+{"id":25,"title":"Míč do ruky","description":"Kdo má míč u sebe, podá ho soupeři do ruky, ne kutálením."},
+{"id":26,"title":"Bez sezení","description":"Mezi cvičeními nikdo nesedí, každý je v pohybu nebo pomáhá."},
+{"id":27,"title":"Co ode mě potřebuješ","description":"Každý se zeptá parťáka, co od něj v obraně potřebuje víc."},
+{"id":28,"title":"Ocenění soupeře","description":"Hezkou akci soupeře každý nahlas ocení."},
+{"id":29,"title":"Sleduj mě","description":"Každý poprosí parťáka, ať sleduje jeden jeho detail a na konci mu řekne, jak to šlo."},
+{"id":30,"title":"Kdo rozhoduje","description":"Dvojice cíleně střídá, kdo rozhoduje o taktice cvičení. Druhý to nekomentuje."},
+{"id":31,"title":"Opačná ruka","description":"Rozcvičku hrají všichni obráceně: bagr s rukama spojenýma obráceně, útok nedominantní rukou."},
+{"id":32,"title":"Nové pravidlo","description":"Hráči vymyslí jedno pravidlo do poslední hry."},
+{"id":33,"title":"Ticho","description":"Jedno cvičení je celé beze slov, jen signály."},
+{"id":34,"title":"Prohozené role","description":"Jednu hru blokuje ten, kdo normálně brání, a naopak."},
+{"id":35,"title":"Kruh na konci","description":"Na konci každý řekne jednu věc, která se mu dnes povedla."},
+{"id":36,"title":"Akce dne","description":"Na konci skupina zvolí nejlepší akci a její autor řekne, co v ní udělal dobře."},
+{"id":37,"title":"Hecovač cvičení","description":"Každé cvičení má jiného kapitána, který ho vede a hecuje ostatní."},
+{"id":38,"title":"Jedna věc pro trenéra","description":"Na konci každý řekne trenérovi jednu věc, kterou by na tréninku změnil."},
+{"id":39,"title":"Gesta","description":"Jedno cvičení se dvojice domlouvá jen gesty, bez slov."},
+{"id":40,"title":"Rychle na pauzu","description":"Po každém cvičení všichni rychle sesbírají míče, aby mohla začít pauza."},
+{"id":41,"title":"Co si beru","description":"Na konci každý řekne, co si z tréninku bere."},
+{"id":42,"title":"Hodnocení soupeřů","description":"Po každém cvičení řekne každý těm, proti kterým hrál, co se jim dařilo."},
+{"id":43,"title":"Palec","description":"Po každém cvičení ukáže každý palcem, jak mu šlo, od palce dolů po palec nahoru. Během tréninku se snaží dostat nahoru."},
+{"id":44,"title":"Na co to je","description":"Po vysvětlení cvičení řekne vždy jiný hráč, na co je cvičení zaměřené."},
+{"id":45,"title":"Potlesk za výměnu","description":"Po každé dlouhé výměně celá skupina zatleská."},
+{"id":46,"title":"Pokřik","description":"Trénink začíná a končí pokřikem, který vymyslí hráči."},
+{"id":47,"title":"Jen pozitivně","description":"Celý trénink se mluví jen pozitivně."},
+{"id":48,"title":"Nový parťák","description":"Do dvojic jde každý s někým, s kým by běžně nešel."},
+{"id":49,"title":"Kdo vybere konec","description":"Hráči zvolí spoluhráče, který určí poslední cvičení na 10 minut."},
+{"id":50,"title":"Sideouty na konec","description":"Posledních 10 minut se hrají sideouty."},
+{"id":51,"title":"Pochvala jménem","description":"Každý pochválí jménem a konkrétně aspoň dva spoluhráče, se kterými zrovna nehraje."},
+{"id":52,"title":"Dík trenérovi","description":"Na konci každý poděkuje trenérovi za jednu konkrétní věc z tréninku."},
+{"id":53,"title":"Dvojice si radí","description":"Po každé výměně si dvojice řekne jednu krátkou věc na příště, nejvýš tři slova."},
+{"id":54,"title":"Slovo pro parťáka","description":"Na konci každý řekne parťákovi jedno pozitivní slovo, které ho dnes vystihlo."},
+{"id":55,"title":"Pomocník dne","description":"Na konci skupina zvolí hráče, který dnes nejvíc pomáhal ostatním."},
+{"id":56,"title":"Fanoušek","description":"Kdo zrovna nehraje, fandí tomu, kdo je na řadě."},
+{"id":57,"title":"Pochvala za snahu","description":"Každý pochválí aspoň jednoho spoluhráče za snahu, ne za výsledek."},
+{"id":58,"title":"Trenér: Otázka pro každého","description":"Trenér za trénink položí každému hráči aspoň jednu otázku místo rady."},
+{"id":59,"title":"Trenér: Pochvala na začátek","description":"Trenér začne každé cvičení jednou konkrétní pochvalou z toho předchozího."},
+{"id":60,"title":"Trenér: Pozorovatel dvojice","description":"Trenér v každém cvičení sleduje jednu dvojici a po cvičení jí řekne jednu věc. Dvojice střídá."},
+{"id":61,"title":"Shrnutí od hráče","description":"Po každém cvičení jeden hráč shrne, co se v něm skupině povedlo. Pokaždé jiný."},
+{"id":62,"title":"Palec za zábavu","description":"Po každém cvičení ukáže každý palcem, jak ho cvičení bavilo. Cíl je hledat si zábavu ve cvičení, aby během tréninku zábava rostla."},
+{"id":63,"title":"Detail pro dvojici","description":"Každá dvojice si vybere jeden společný detail a celý trénink ho hlídá."},
+{"id":64,"title":"Pokřik dvojice","description":"Každá dvojice si vymyslí vlastní krátký pokřik po vyhraném bodu."},
+{"id":65,"title":"Otázka na soupeře","description":"Po cvičení se každý zeptá soupeře, co mu na jeho hře dělalo problém."},
+{"id":66,"title":"Tajný pomocník","description":"Na začátku si každý hrou určí spoluhráče, kterému celý trénink nenápadně pomáhá. Na konci se hádá, kdo komu pomáhal."},
+{"id":67,"title":"Jména při podání","description":"Kdo podává míč, řekne jméno toho, komu ho podává."},
+{"id":68,"title":"Povzbuzení soupeře","description":"Po chybě soupeře ho soupeř pozitivně povzbudí."},
+{"id":69,"title":"Kliky hned","description":"Hned po vylosování dá každý 15 kliků."},
+{"id":70,"title":"Náběhy na začátek","description":"Trénink začíná 15 náběhy na smeč pro každého."},
+{"id":71,"title":"Servis na konec","description":"Po tréninku dá každý 10 podání v kuse bez chyby."},
+{"id":72,"title":"Angličáky na start","description":"Trénink začíná 10 angličáky pro každého."},
+{"id":73,"title":"Plank na konec","description":"Trénink končí minutou v planku pro všechny."},
+{"id":74,"title":"Kliky v pauze","description":"V každé pauze mezi cvičeními dá každý 5 kliků."},
+{"id":75,"title":"Dřepy pro poražené","description":"Dvojice, která prohraje závěrečnou hru, si dá 30 dřepů s výskokem."},
+{"id":76,"title":"Poražení uklízí","description":"Kurt na konci uklízí dvojice, která prohrála poslední hru."},
+{"id":77,"title":"Poslední uklízí","description":"Kurt uklízí dvojice hráčů, která dnes přišla na kurty jako poslední."},
+{"id":78,"title":"Vítězové vybírají","description":"Vítězové poslední hry vyberou, co dá zbytek skupiny: 20 kliků, 20 dřepů, nebo 10 rovinek sprint."},
+{"id":79,"title":"Míč na zemi","description":"Když při warm-up cvičení spadne míč na zem, dá si celá skupina 5 dřepů nebo 5 kliků."},
+{"id":80,"title":"Fair play","description":"Ve hrách si každá dvojice sama hlásí svoje chyby, třeba dotek sítě nebo aut, hned po chybě."},
+{"id":81,"title":"Fanklub dvojice","description":"Každá dvojice si na začátku vylosuje jinou dvojici a celý trénink jí fandí."},
+{"id":82,"title":"Atypické dvojice","description":"V rámci tréninku se dvojice skládají atypicky, třeba polař s polařem nebo blokař s blokařem."},
+{"id":83,"title":"Bez výmluv","description":"Za každou výmluvu dá hráč tři kliky. Kontroluje to skupina."},
+{"id":84,"title":"Dobrá zpráva","description":"Na začátku řekne každý jednu dobrou věc, která se mu dnes stala."},
+{"id":85,"title":"Kapitán dne","description":"Skupina zvolí kapitána, který rozdělí dvojice do závěrečné hry."},
+{"id":86,"title":"Shrnutí od losujícího","description":"Trénink na konci shrne hráč, který vylosoval kartičku."},
+{"id":87,"title":"Trenér: Pozorovatel na přání","description":"Hráč si před cvičením řekne, co chce, aby na něm trenér sledoval. Během tréninku trenér vystřídá všechny hráče."},
+{"id":88,"title":"Výskoky na začátek","description":"Trénink začíná 20 výskoky na blok pro každého."},
+{"id":89,"title":"Kliky pro poražené","description":"Dvojice, která prohraje kteroukoli hru, dá 10 kliků."},
+{"id":90,"title":"Sprinty na konec","description":"Trénink končí 10 rovinkami sprint pro všechny."},
+{"id":91,"title":"Dřepy za servis","description":"Za každé zkažené podání v závěrečné hře dá hráč po tréninku 5 dřepů."},
+{"id":92,"title":"Dvojice skládá hráč","description":"Na každé cvičení skládá dvojice jiný hráč."},
+{"id":93,"title":"Soupeř dne","description":"Na konci každý řekne, se kterým soupeřem se mu dnes hrálo nejlíp a proč."},
+{"id":94,"title":"Dilema losujícího","description":"Na začátku tréninku losující rozhodne za všechny: buď se na konci hraje závěrečná hra a každý dá 40 kliků, nebo se závěrečná hra nehraje a nikdo nedělá nic."},
+{"id":95,"title":"Losující určí","description":"Hned po vylosování určí losující buď jednoho hráče, který dá 15 angličáků, nebo tři hráče, kteří dají po pěti."},
+{"id":96,"title":"Úklid s parťákem","description":"Losující si vybere parťáka, se kterým po tréninku uklidí kurt."},
+{"id":97,"title":"Pod tlakem","description":"Na konci tréninku dá losující před ostatními 5 podání v kuse bez chyby, ostatní mu fandí. Když se mu to nepovede, dá celá skupina 10 dřepů."},
+{"id":98,"title":"Parťák od losujícího","description":"Losující si vybere parťáka, se kterým hraje celý trénink ve dvojici."},
+{"id":99,"title":"Favorit","description":"Každý si na začátku vybere jednoho spoluhráče a celý trénink ho nejvíc povzbuzuje."},
+{"id":100,"title":"Losující páruje","description":"Losující určí, která dvojice hraje v závěrečné hře proti které."},
+{"id":101,"title":"Pochvaly od losujícího","description":"Na konci losující pochválí tři spoluhráče, každého za jinou konkrétní věc."}
+];
+
+  const TOTAL = CARDS.length;
+  const KEY = 'treninkove-karty:aktualni';  // { id, ts } of the card on screen
+  const TTL = 3 * 60 * 60 * 1000;            // memory lifetime: 3 hours from the draw
+  const SKEW = 5 * 60 * 1000;                // tolerate small clock corrections (record slightly "in the future")
+  const RATIO = 0.66;                        // card width / height
+  const OPEN_MS = 560;                       // draw animation (slide out + flip)
+  const CLOSE_MS = 420;                      // card returns to the deck
+  const PERSP = 1100;
+
+  const $ = (id) => document.getElementById(id);
+  const app = $('app'), home = $('home'), head = $('head'), deck = $('deck'), top = $('deck-top'), hint = $('hint');
+  const drawn = $('drawn'), back = $('drawn-back'), front = $('drawn-front');
+  const num = $('num'), title = $('title'), desc = $('desc'), body = $('body'), closeBtn = $('close');
+  const motion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+
+  let view = 'home';        // 'home' | 'card' | 'moving'
+  let current = null;       // in-memory copy of the record, used when storage is unavailable
+  let busy = false;         // an animation is running
+  let pendingSync = false;  // a sync was requested during an animation
+  let running = [];         // animations to cancel when settling
+  let geo = { cw: 340, ch: 515, dw: 245, dh: 371 };
+
+  /* ---------- storage: every access guarded, the app keeps working without it ---------- */
+
+  // Returns the record, null when there is none, or undefined when storage is unavailable.
+  function readRecord() {
+    let raw;
+    try { raw = window.localStorage.getItem(KEY); } catch (e) { return undefined; }
+    if (!raw) return null;
+    try {
+      const rec = JSON.parse(raw);
+      if (rec && Number.isInteger(rec.id) && Number.isFinite(rec.ts)) return rec;
+    } catch (e) { /* malformed value */ }
+    clearRecord();
+    return null;
+  }
+  function writeRecord(rec) { try { window.localStorage.setItem(KEY, JSON.stringify(rec)); } catch (e) { /* no memory */ } }
+  function clearRecord() { try { window.localStorage.removeItem(KEY); } catch (e) { /* no memory */ } }
+
+  const byId = (id) => CARDS.find((c) => c.id === id);
+  function isFresh(rec, now) {
+    const age = now - rec.ts;
+    return age >= -SKEW && age < TTL && !!byId(rec.id);
+  }
+
+  /* ---------- views ---------- */
+
+  function render(card) {
+    num.textContent = 'Karta ' + card.id + '/' + TOTAL;
+    title.textContent = card.title;
+    desc.textContent = card.description;
+    body.scrollTop = 0;
+  }
+  function setView(v) { view = v; app.dataset.view = v; }
+
+  const track = (a) => { running.push(a); return a; };
+  function settle() {
+    running.forEach((a) => { try { a.cancel(); } catch (e) { /* already gone */ } });
+    running = [];
+    top.style.visibility = '';
+  }
+
+  // Instant switches, used when restoring from memory or when the memory expired.
+  function showCard(rec) {
+    settle();
+    current = { id: rec.id, ts: rec.ts };
+    render(byId(rec.id));
+    setView('card');
+  }
+  function showHome() {
+    settle();
+    current = null;
+    setView('home');
+  }
+
+  /* ---------- memory check: on open and on return from background ---------- */
+
+  function sync() {
+    if (busy) { pendingSync = true; return; }
+    const stored = readRecord();
+    const rec = stored || current;  // fall back to memory if storage is unavailable or the save failed
+    if (rec && isFresh(rec, Date.now())) {
+      if (view !== 'card' || !current || current.id !== rec.id || current.ts !== rec.ts) showCard(rec);
+    } else {
+      if (rec) clearRecord();       // 3 hours passed (or invalid record): forget it
+      if (view !== 'home' || current) showHome();
+    }
+  }
+
+  /* ---------- draw & close ---------- */
+
+  function draw(viaKeyboard) {
+    if (busy || view !== 'home') return;
+    const card = CARDS[Math.floor(Math.random() * TOTAL)];  // with replacement: always from all cards
+    current = { id: card.id, ts: Date.now() };
+    writeRecord(current);
+    render(card);
+    animateOpen(viaKeyboard);
+  }
+
+  function closeCard(viaKeyboard) {
+    if (busy || view !== 'card') return;
+    clearRecord();
+    current = null;
+    animateClose(viaKeyboard);
+  }
+
+  /* ---------- animation ---------- */
+
+  const canAnimate = () => typeof drawn.animate === 'function' && !(motion && motion.matches);
+
+  // Run fn once: when the animation finishes, or after a timeout if no finish event ever arrives,
+  // so the app can never get stuck mid-animation.
+  let flight = 0;
+  function whenDone(anim, ms, fn) {
+    const id = ++flight;
+    const run = () => { if (id === flight) { flight++; fn(); } };
+    anim.onfinish = run;
+    setTimeout(run, ms + 400);
+  }
+  const pose = (x, y, s, r) =>
+    'translate(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px) perspective(' + PERSP + 'px) scale(' + s.toFixed(4) + ') rotateY(' + r + 'deg)';
+
+  // Offsets that put the big card exactly over the top card of the deck.
+  function geometry() {
+    const d = deck.getBoundingClientRect();   // the deck itself is never transformed
+    const c = drawn.getBoundingClientRect();  // the card at rest, centred
+    const s = geo.dw / geo.cw;
+    const dx = d.left + geo.dw / 2 - (c.left + c.width / 2);
+    const dy = d.top + geo.dh / 2 - (c.top + c.height / 2);
+    const lift = Math.round(geo.dh * 0.09);
+    const k = 0.45;  // edge-on pose is 45 % of the way from the lifted card to the centre
+    return { dx, dy, s, lift, mx: dx * (1 - k), my: (dy - lift) * (1 - k), ms: s + (1 - s) * k };
+  }
+
+  // Two half-turns: the back turns to edge-on, the faces swap, the front turns in.
+  // No reliance on backface-visibility, which is fragile in Safari.
+  function animateOpen(viaKeyboard) {
+    busy = true;
+    settle();
+    const g = geometry();
+    setView('moving');
+    top.style.visibility = 'hidden';
+    if (!canAnimate()) { finishOpen(viaKeyboard); return; }
+    const K = 0.54, t = OPEN_MS;
+    const card = track(drawn.animate([
+      { offset: 0,    transform: pose(g.dx, g.dy, g.s, 0),          easing: 'cubic-bezier(.25,.6,.35,1)' },
+      { offset: 0.22, transform: pose(g.dx, g.dy - g.lift, g.s, 0), easing: 'cubic-bezier(.55,0,.85,.55)' },
+      { offset: K,    transform: pose(g.mx, g.my, g.ms, 90) },
+      { offset: K,    transform: pose(g.mx, g.my, g.ms, -90),       easing: 'cubic-bezier(.15,.55,.25,1)' },
+      { offset: 1,    transform: pose(0, 0, 1, 0) }
+    ], { duration: t }));
+    track(back.animate([{ opacity: 1 }, { opacity: 1, offset: K }, { opacity: 0, offset: K }, { opacity: 0 }], { duration: t }));
+    track(front.animate([{ opacity: 0 }, { opacity: 0, offset: K }, { opacity: 1, offset: K }, { opacity: 1 }], { duration: t }));
+    track(home.animate([{ opacity: 1 }, { opacity: 0 }], { duration: t * 0.55, easing: 'ease-out', fill: 'forwards' }));
+    whenDone(card, t, () => finishOpen(viaKeyboard));
+  }
+  function finishOpen(viaKeyboard) {
+    setView('card');
+    settle();
+    busy = false;
+    if (viaKeyboard) closeBtn.focus();
+    if (pendingSync) { pendingSync = false; sync(); }
+  }
+
+  function animateClose(viaKeyboard) {
+    busy = true;
+    settle();
+    const g = geometry();
+    setView('moving');
+    top.style.visibility = 'hidden';
+    if (!canAnimate()) { finishClose(viaKeyboard); return; }
+    const K = 0.42, opts = { duration: CLOSE_MS, fill: 'forwards' };
+    const card = track(drawn.animate([
+      { offset: 0,   transform: pose(0, 0, 1, 0),                  easing: 'cubic-bezier(.45,0,.85,.45)' },
+      { offset: K,   transform: pose(g.mx, g.my, g.ms, -90) },
+      { offset: K,   transform: pose(g.mx, g.my, g.ms, 90),        easing: 'cubic-bezier(.2,.55,.4,1)' },
+      { offset: 0.8, transform: pose(g.dx, g.dy - g.lift, g.s, 0), easing: 'cubic-bezier(.4,0,.2,1)' },
+      { offset: 1,   transform: pose(g.dx, g.dy, g.s, 0) }
+    ], opts));
+    track(front.animate([{ opacity: 1 }, { opacity: 1, offset: K }, { opacity: 0, offset: K }, { opacity: 0 }], opts));
+    track(back.animate([{ opacity: 0 }, { opacity: 0, offset: K }, { opacity: 1, offset: K }, { opacity: 1 }], opts));
+    track(home.animate([{ opacity: 0 }, { opacity: 1 }], { duration: CLOSE_MS * 0.6, easing: 'ease-out' }));
+    whenDone(card, CLOSE_MS, () => finishClose(viaKeyboard));
+  }
+  function finishClose(viaKeyboard) {
+    setView('home');
+    settle();
+    busy = false;
+    if (viaKeyboard) deck.focus();
+    if (pendingSync) { pendingSync = false; sync(); }
+  }
+
+  /* ---------- layout: largest card that fits, deck about 3/4 of it ---------- */
+
+  function fit() {
+    const cs = getComputedStyle(app);
+    const w = app.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    const h = app.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    const cw = Math.max(200, Math.floor(Math.min(w, 440, h * RATIO)));
+    const gap = parseFloat(getComputedStyle(deck).marginTop) || 0;
+    const room = h - head.offsetHeight - hint.offsetHeight - 2 * gap;
+    const dw = Math.max(120, Math.min(Math.floor(cw * 0.72), Math.floor(room / 1.105 * RATIO)));
+    geo = { cw, ch: Math.round(cw / RATIO), dw, dh: Math.round(dw / RATIO) };
+    const st = document.documentElement.style;
+    st.setProperty('--cw', geo.cw + 'px');
+    st.setProperty('--ch', geo.ch + 'px');
+    st.setProperty('--dw', geo.dw + 'px');
+    st.setProperty('--dh', geo.dh + 'px');
+  }
+
+  /* ---------- events ---------- */
+
+  deck.addEventListener('click', (e) => draw(e.detail === 0));
+  closeBtn.addEventListener('click', (e) => closeCard(e.detail === 0));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeCard(true); });
+  // A home-screen app on iPhone is only suspended, so check the memory whenever it comes back.
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sync(); });
+  window.addEventListener('pageshow', () => sync());
+  window.addEventListener('resize', fit);
+  document.addEventListener('touchstart', () => {}, { passive: true });  // enables :active states on iOS
+
+  fit();
+  sync();
+}
+</script>
+</body>
+</html>
